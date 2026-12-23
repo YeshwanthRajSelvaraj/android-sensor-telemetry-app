@@ -13,5 +13,5 @@
   <string name="app_name">Sensor Explorer</string>
   <string name="btn_start_sensors">Start Monitoring</string>
   <string name="btn_stop_sensors">Stop Monitoring</string>
-  <string name="lab_subtitle">Lab Exp 6: Sensor APIs &amp; Real-Time Data (5 Marks)</string>
+  <string name="lab_subtitle">Motion Sensor APIs &amp; Real-Time Telemetry</string>
 </resources>
