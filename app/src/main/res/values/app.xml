@@ -1,0 +1,17 @@
+<?xml version='1.0' encoding='utf8'?>
+<resources>
+  <color name="axis_x">#d32f2f</color>
+  <color name="axis_y">#388e3c</color>
+  <color name="axis_z">#1976d2</color>
+  <color name="background">#ede7f6</color>
+  <color name="btn_start">#2e7d32</color>
+  <color name="btn_stop">#c62828</color>
+  <color name="primary">#4527a0</color>
+  <color name="surface">#ffffff</color>
+  <color name="text_primary">#212121</color>
+  <color name="text_secondary">#757575</color>
+  <string name="app_name">Sensor Explorer</string>
+  <string name="btn_start_sensors">Start Monitoring</string>
+  <string name="btn_stop_sensors">Stop Monitoring</string>
+  <string name="lab_subtitle">Lab Exp 6: Sensor APIs &amp; Real-Time Data (5 Marks)</string>
+</resources>
