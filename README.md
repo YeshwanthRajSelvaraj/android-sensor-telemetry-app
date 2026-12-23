@@ -2,7 +2,7 @@
 
 Discover available sensors and compare motion readings across axes.
 
-[Download debug APKs](https://github.com/YeshwanthRajSelvaraj/android-hardware-sensor-telemetry/releases/tag/lab-1) &middot; [Architecture](#end-to-end-architecture) &middot; [Tech stack](#tech-stack) &middot; [Build and install](#build-and-install)
+[Download debug APKs](https://github.com/YeshwanthRajSelvaraj/android-sensor-telemetry-app/releases/tag/lab-1) &middot; [Architecture](#end-to-end-architecture) &middot; [Tech stack](#tech-stack) &middot; [Build and install](#build-and-install)
 
 ## End-to-End Architecture
 
@@ -54,8 +54,8 @@ Use **JDK 21**, Android Studio, and an Android SDK with the target platform inst
 | `app` | `com.lab.sensorexplorer` | 24 | 36.1 | [Java](app/src/main/java) |
 
 ```sh
-git clone https://github.com/YeshwanthRajSelvaraj/android-hardware-sensor-telemetry.git
-cd android-hardware-sensor-telemetry
+git clone https://github.com/YeshwanthRajSelvaraj/android-sensor-telemetry-app.git
+cd android-sensor-telemetry-app
 ./gradlew assembleDebug testDebugUnitTest
 adb install -r app/build/outputs/apk/debug/app-debug.apk
 ```
